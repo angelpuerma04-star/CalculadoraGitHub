@@ -6,6 +6,21 @@ public class Calculadora {
 		return a + b;
 	}
 	
+	public static double restar(double a, double b) {
+		return a - b;
+	}
+	
+	public static double multiplicar(double a, double b) {
+		return a * b;
+	}
+	
+	public static double dividir(double a, double b) {
+		if(b == 0) {
+			System.out.println("Divisor cero");
+		}	
+		return a / b;
+	}
+	
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		System.out.println("Calculadora GitHub");
