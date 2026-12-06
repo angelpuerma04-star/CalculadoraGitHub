@@ -10,10 +10,6 @@ public class Calculadora {
 		return a - b;
 	}
 	
-	public static double potencia(double base, int exponente) {
-		return (exponente - 1) * (base * base);
-		
-	}
 	
 	public static boolean esPar(int numero) {
 		if(numero % 2 == 0) {
@@ -36,7 +32,6 @@ public class Calculadora {
 		System.out.println("Calculadora GitHub");
 		System.out.println("Suma: " + sumar(8,4));
 		System.out.println("Es par " + esPar(4));
-		System.out.println("Potencias " + potencia(30,2));
 
 	}
 
