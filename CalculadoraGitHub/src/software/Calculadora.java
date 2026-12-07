@@ -11,6 +11,14 @@ public class Calculadora {
 	}
 	
 	
+	public static boolean esPar(int numero) {
+		if(numero % 2 == 0) {
+			return true;
+		}	else {
+			return false;
+		}
+	}
+	
 	
 	public static double dividir(double a, double b) {
 		if(b == 0) {
@@ -23,6 +31,7 @@ public class Calculadora {
 		// TODO Auto-generated method stub
 		System.out.println("Calculadora GitHub");
 		System.out.println("Suma: " + sumar(8,4));
+		System.out.println("Es par " + esPar(4));
 
 	}
 
